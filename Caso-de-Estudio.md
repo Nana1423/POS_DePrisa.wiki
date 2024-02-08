@@ -1,5 +1,3 @@
-# Caso de Estudio
-
 La empresa Caminando de Prisa, está teniendo serios problemas, debido a que se realiza la facturación manualmente, por lo que ha decidido contratarlo a usted como Ingeniero de Sistemas para que desarrolle un software de facturación a su medida. En la entrevista, el Director de la empresa, le informa, con que cuenta y que desea para su Empresa:
 
 1. La empresa es vendedora de artículos de oficina.
