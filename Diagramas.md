@@ -1,2 +1,3 @@
 ## Diagrama de Clase 
-![Diagrama de Clases DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/a476161c-1d74-4a1c-a82c-6fab364cc5f2)
+![Diagrama de Clases DePrisa v2](https://github.com/Nana1423/POS_DePrisa/assets/103607877/07b57da0-3a14-40fd-badd-4c7a51a05365)
+
