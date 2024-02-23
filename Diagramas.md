@@ -7,7 +7,7 @@
 ![Diagrama Actividad Login DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/05e2939d-3466-4319-bb24-5d7d93990ae4)
 
 ### Facturación
-![Diagrama Actividad Factura DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/1347fb03-f644-4689-acf7-b8f329dc0fdd)
+![Diagrama Actividad Factura DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/7ef41e49-b6cd-48e3-9865-cbfa4a543231)
 
 ### Creación de usuario
 **Pendiente**
