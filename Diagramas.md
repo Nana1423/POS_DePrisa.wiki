@@ -3,19 +3,19 @@
 
 ## Diagramas de Actividades
 
-### Inicio de Sesion
+### Inicio de Sesión
 ![Diagrama Actividad Login DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/05e2939d-3466-4319-bb24-5d7d93990ae4)
 
-### Facturacion
+### Facturación
+![Diagrama Actividad Factura DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/1347fb03-f644-4689-acf7-b8f329dc0fdd)
+
+### Creación de usuario
 **Pendiente**
 
-### Creacion de Usuario
+### Creación de producto
 **Pendiente**
 
-### Creacion de Producto
-**Pendiente**
-
-### Generacion de Reporte
+### Generación de reportes
 **Pendiente**
 
 ## Caso de Uso
