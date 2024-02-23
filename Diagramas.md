@@ -4,7 +4,7 @@
 ## Diagramas de Actividades
 
 ### Inicio de Sesión
-![Diagrama Actividad Login DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/05e2939d-3466-4319-bb24-5d7d93990ae4)
+![Diagrama Actividad Login DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/67354099-bab0-4840-9260-5382a729bcf6)
 
 ### Facturación
 ![Diagrama Actividad Factura DePrisa](https://github.com/Nana1423/POS_DePrisa/assets/103607877/7ef41e49-b6cd-48e3-9865-cbfa4a543231)
